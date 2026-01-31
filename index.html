@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cook From What You Have</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>🍳 Cook From What You Have</h1>
+
+    <input
+      type="text"
+      id="ingredientInput"
+      placeholder="Enter ingredients (e.g. rice, tomato, onion)"
+    >
+    
+    <h3> OR Select Ingredients</h3> 
+    <!-- CHECKBOXES -->
+    <div class="ingredients"> 
+    <label><input type="checkbox" value="rice"> Rice</label> 
+    <label><input type="checkbox" value="tomato"> Tomato</label> 
+    <label><input type="checkbox" value="onion"> Onion</label> 
+    <label><input type="checkbox" value="garlic"> Garlic</label> 
+    <label><input type="checkbox" value="oil"> Oil</label> 
+    <label><input type="checkbox" value="masala"> Masala</label> 
+    <label><input type="checkbox" value="water"> Water</label> 
+    <label><input type="checkbox" value="paneer"> Paneer</label> 
+    <label><input type="checkbox" value="brinjal"> Brinjal</label> 
+    <label><input type="checkbox" value="lentils"> Lentils</label> 
+    <label><input type="checkbox" value="cheese"> Cheese</label> 
+    
+    <div class="buttons">
+      <button class="find-btn" onclick="findRecipes()">Find Recipes</button>
+      <button class="reset-btn" onclick="resetApp()">Reset</button>
+    </div>
+    </div>
+
+    <div id="results"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
